@@ -1,0 +1,358 @@
+/**
+ * ═══════════════════════════════════════════════════════════════════════════════
+ * OAK & BARREL — DESIGN TOKENS
+ * Premium Dining Experience Design System
+ * ═══════════════════════════════════════════════════════════════════════════════
+ *
+ * A refined, warm aesthetic inspired by aged oak, amber spirits, and the
+ * intimate atmosphere of craft dining. Deep forest greens meet warm coppers
+ * and creamy neutrals for a sophisticated yet inviting palette.
+ */
+
+:root {
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * COLOR SYSTEM
+   * ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * PRIMARY: Forest & Oak
+   * Deep, grounding greens reminiscent of aged oak barrels and forest canopies
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --color-forest-950: #0a0f0a;      /* Deepest background, near-black green */
+  --color-forest-900: #111a11;      /* Primary dark background */
+  --color-forest-850: #151f15;      /* Card backgrounds on dark */
+  --color-forest-800: #1a261a;      /* Elevated surfaces */
+  --color-forest-700: #243324;      /* Borders on dark backgrounds */
+  --color-forest-600: #2f442f;      /* Muted text on dark */
+  --color-forest-500: #3d5a3d;      /* Secondary text on dark */
+  --color-forest-400: #5a7a5a;      /* Disabled states */
+  --color-forest-300: #7a9a7a;      /* Placeholder text */
+  --color-forest-200: #a3bfa3;      /* Light accents */
+  --color-forest-100: #d4e5d4;      /* Very light green tint */
+  --color-forest-50: #f0f5f0;       /* Lightest green wash */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * ACCENT: Copper & Amber
+   * Warm, inviting tones of aged copper and amber spirits
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --color-copper-900: #3d1f0a;      /* Darkest copper */
+  --color-copper-800: #5c2e0f;      /* Deep amber */
+  --color-copper-700: #7a3d14;      /* Rich copper */
+  --color-copper-600: #994d1a;      /* Warm amber */
+  --color-copper-500: #c4652a;      /* Primary accent — THE signature orange */
+  --color-copper-400: #d4854a;      /* Hover state */
+  --color-copper-300: #e4a56a;      /* Light copper */
+  --color-copper-200: #f0c5a0;      /* Soft amber */
+  --color-copper-100: #f8e0cc;      /* Cream copper tint */
+  --color-copper-50: #fdf5ed;       /* Lightest copper wash */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * NEUTRAL: Cream & Stone
+   * Warm, natural neutrals with subtle warm undertones
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --color-cream-950: #1a1816;       /* Near-black warm */
+  --color-cream-900: #2a2622;       /* Very dark warm gray */
+  --color-cream-800: #3d3833;       /* Dark warm gray */
+  --color-cream-700: #5c5550;       /* Medium dark */
+  --color-cream-600: #7a7370;       /* Muted text */
+  --color-cream-500: #99918c;       /* Secondary text */
+  --color-cream-400: #b8b0aa;       /* Disabled text */
+  --color-cream-300: #d4ccc6;       /* Borders on light */
+  --color-cream-200: #e8e2dc;       /* Light backgrounds */
+  --color-cream-100: #f5f1ec;       /* Off-white warm */
+  --color-cream-50: #fdfcfa;        /* Primary light background */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * SEMANTIC COLORS
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --color-success: #4a7c59;         /* Muted forest green */
+  --color-success-light: #e8f0ea;
+  --color-warning: #c4652a;         /* Uses copper accent */
+  --color-warning-light: #fdf5ed;
+  --color-error: #a63d3d;           /* Muted burgundy red */
+  --color-error-light: #f8eded;
+  --color-info: #3d5a6f;            /* Steel blue-gray */
+  --color-info-light: #edf2f5;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY
+   * ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * Font Families
+   *
+   * Display: Playfair Display — Elegant serif with dramatic contrast,
+   *          perfect for headlines and brand moments
+   *
+   * Body: Source Serif 4 — Highly readable serif that pairs beautifully
+   *       with Playfair, maintains warmth in body text
+   *
+   * UI: DM Sans — Clean geometric sans-serif for buttons, labels,
+   *     navigation, and functional UI elements
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --font-display: 'Playfair Display', 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Source Serif 4', 'Georgia', serif;
+  --font-ui: 'DM Sans', 'Helvetica Neue', 'Arial', sans-serif;
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * Font Weights
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * Type Scale (based on 1.25 ratio — Major Third)
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --text-xs: 0.64rem;               /* 10.24px — Fine print */
+  --text-sm: 0.8rem;                /* 12.8px — Captions, labels */
+  --text-base: 1rem;                /* 16px — Body text */
+  --text-lg: 1.25rem;               /* 20px — Lead paragraphs */
+  --text-xl: 1.563rem;              /* 25px — Section headers */
+  --text-2xl: 1.953rem;             /* 31.25px — Card titles */
+  --text-3xl: 2.441rem;             /* 39px — Page sections */
+  --text-4xl: 3.052rem;             /* 48.8px — Hero subheadlines */
+  --text-5xl: 3.815rem;             /* 61px — Hero headlines */
+  --text-6xl: 4.768rem;             /* 76.3px — Display, editorial */
+  --text-7xl: 5.96rem;              /* 95.4px — Giant display */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * Line Heights
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --leading-none: 1;                /* Display headlines */
+  --leading-tight: 1.15;            /* Headlines */
+  --leading-snug: 1.3;              /* Subheadlines */
+  --leading-normal: 1.5;            /* Body text */
+  --leading-relaxed: 1.625;         /* Long-form reading */
+  --leading-loose: 1.8;             /* Spacious paragraphs */
+
+  /* ─────────────────────────────────────────────────────────────────────────────
+   * Letter Spacing
+   * ───────────────────────────────────────────────────────────────────────────── */
+  --tracking-tighter: -0.03em;      /* Large display text */
+  --tracking-tight: -0.015em;       /* Headlines */
+  --tracking-normal: 0;             /* Body text */
+  --tracking-wide: 0.025em;         /* UI labels */
+  --tracking-wider: 0.05em;         /* Buttons, all-caps */
+  --tracking-widest: 0.1em;         /* Eyebrow text, category labels */
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SPACING SYSTEM (8px base)
+   * ═══════════════════════════════════════════════════════════════════════════ */
+  --space-0: 0;
+  --space-px: 1px;
+  --space-0-5: 0.125rem;            /* 2px */
+  --space-1: 0.25rem;               /* 4px */
+  --space-1-5: 0.375rem;            /* 6px */
+  --space-2: 0.5rem;                /* 8px — Base unit */
+  --space-2-5: 0.625rem;            /* 10px */
+  --space-3: 0.75rem;               /* 12px */
+  --space-3-5: 0.875rem;            /* 14px */
+  --space-4: 1rem;                  /* 16px */
+  --space-5: 1.25rem;               /* 20px */
+  --space-6: 1.5rem;                /* 24px */
+  --space-7: 1.75rem;               /* 28px */
+  --space-8: 2rem;                  /* 32px */
+  --space-9: 2.25rem;               /* 36px */
+  --space-10: 2.5rem;               /* 40px */
+  --space-11: 2.75rem;              /* 44px */
+  --space-12: 3rem;                 /* 48px */
+  --space-14: 3.5rem;               /* 56px */
+  --space-16: 4rem;                 /* 64px */
+  --space-20: 5rem;                 /* 80px */
+  --space-24: 6rem;                 /* 96px */
+  --space-28: 7rem;                 /* 112px */
+  --space-32: 8rem;                 /* 128px */
+  --space-36: 9rem;                 /* 144px */
+  --space-40: 10rem;                /* 160px */
+  --space-44: 11rem;                /* 176px */
+  --space-48: 12rem;                /* 192px */
+  --space-52: 13rem;                /* 208px */
+  --space-56: 14rem;                /* 224px */
+  --space-60: 15rem;                /* 240px */
+  --space-64: 16rem;                /* 256px */
+  --space-72: 18rem;                /* 288px */
+  --space-80: 20rem;                /* 320px */
+  --space-96: 24rem;                /* 384px */
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * LAYOUT
+   * ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* Container widths */
+  --container-xs: 20rem;            /* 320px — Mobile */
+  --container-sm: 24rem;            /* 384px */
+  --container-md: 28rem;            /* 448px */
+  --container-lg: 32rem;            /* 512px */
+  --container-xl: 36rem;            /* 576px */
+  --container-2xl: 42rem;           /* 672px — Content width */
+  --container-3xl: 48rem;           /* 768px */
+  --container-4xl: 56rem;           /* 896px */
+  --container-5xl: 64rem;           /* 1024px */
+  --container-6xl: 72rem;           /* 1152px */
+  --container-7xl: 80rem;           /* 1280px — Max content */
+  --container-full: 90rem;          /* 1440px — Full width sections */
+
+  /* Grid */
+  --grid-columns: 12;
+  --grid-gutter: var(--space-6);
+  --grid-margin: var(--space-6);
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BORDERS & SHAPES
+   * ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* Border Radius */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;             /* 4px — Subtle rounding */
+  --radius-md: 0.5rem;              /* 8px — Default radius */
+  --radius-lg: 0.75rem;             /* 12px — Cards */
+  --radius-xl: 1rem;                /* 16px — Large cards */
+  --radius-2xl: 1.5rem;             /* 24px — Modal, prominent cards */
+  --radius-3xl: 2rem;               /* 32px — Hero elements */
+  --radius-full: 9999px;            /* Pills, avatars */
+
+  /* Border Widths */
+  --border-0: 0;
+  --border-1: 1px;
+  --border-2: 2px;
+  --border-4: 4px;
+  --border-8: 8px;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SHADOWS
+   * Warm-tinted shadows for organic feel
+   * ═══════════════════════════════════════════════════════════════════════════ */
+  --shadow-color: 20 15% 10%;       /* Warm shadow base */
+
+  --shadow-xs: 0 1px 2px hsl(var(--shadow-color) / 0.05);
+  --shadow-sm: 0 1px 3px hsl(var(--shadow-color) / 0.08),
+               0 1px 2px hsl(var(--shadow-color) / 0.06);
+  --shadow-md: 0 4px 6px hsl(var(--shadow-color) / 0.07),
+               0 2px 4px hsl(var(--shadow-color) / 0.06);
+  --shadow-lg: 0 10px 15px hsl(var(--shadow-color) / 0.08),
+               0 4px 6px hsl(var(--shadow-color) / 0.05);
+  --shadow-xl: 0 20px 25px hsl(var(--shadow-color) / 0.10),
+               0 8px 10px hsl(var(--shadow-color) / 0.06);
+  --shadow-2xl: 0 25px 50px hsl(var(--shadow-color) / 0.18);
+  --shadow-inner: inset 0 2px 4px hsl(var(--shadow-color) / 0.06);
+
+  /* Glow effects for accent elements */
+  --glow-copper: 0 0 20px hsl(25 70% 45% / 0.3),
+                 0 0 40px hsl(25 70% 45% / 0.15);
+  --glow-copper-lg: 0 0 30px hsl(25 70% 45% / 0.4),
+                    0 0 60px hsl(25 70% 45% / 0.2);
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TRANSITIONS & ANIMATION
+   * ═══════════════════════════════════════════════════════════════════════════ */
+
+  /* Duration */
+  --duration-instant: 0ms;
+  --duration-fast: 100ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --duration-slower: 500ms;
+  --duration-slowest: 700ms;
+
+  /* Timing Functions */
+  --ease-linear: linear;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Custom easing for character */
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-dramatic: cubic-bezier(0.6, 0, 0.1, 1);
+
+  /* Common transitions */
+  --transition-colors: color var(--duration-normal) var(--ease-out),
+                       background-color var(--duration-normal) var(--ease-out),
+                       border-color var(--duration-normal) var(--ease-out);
+  --transition-opacity: opacity var(--duration-normal) var(--ease-out);
+  --transition-transform: transform var(--duration-slow) var(--ease-smooth);
+  --transition-all: all var(--duration-normal) var(--ease-out);
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * Z-INDEX SCALE
+   * ═══════════════════════════════════════════════════════════════════════════ */
+  --z-below: -1;
+  --z-base: 0;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-popover: 500;
+  --z-tooltip: 600;
+  --z-toast: 700;
+  --z-max: 9999;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BREAKPOINTS (for reference — use in media queries)
+   * ═══════════════════════════════════════════════════════════════════════════ */
+  /*
+   * --breakpoint-sm: 640px;
+   * --breakpoint-md: 768px;
+   * --breakpoint-lg: 1024px;
+   * --breakpoint-xl: 1280px;
+   * --breakpoint-2xl: 1536px;
+   */
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+ * DARK THEME (Default — based on reference images)
+ * ═══════════════════════════════════════════════════════════════════════════════ */
+:root,
+[data-theme="dark"] {
+  /* Surfaces */
+  --surface-ground: var(--color-forest-950);
+  --surface-base: var(--color-forest-900);
+  --surface-raised: var(--color-forest-850);
+  --surface-overlay: var(--color-forest-800);
+
+  /* Text */
+  --text-primary: var(--color-cream-50);
+  --text-secondary: var(--color-cream-400);
+  --text-muted: var(--color-forest-400);
+  --text-accent: var(--color-copper-500);
+
+  /* Borders */
+  --border-default: var(--color-forest-700);
+  --border-muted: var(--color-forest-800);
+  --border-accent: var(--color-copper-600);
+
+  /* Interactive */
+  --interactive-default: var(--color-copper-500);
+  --interactive-hover: var(--color-copper-400);
+  --interactive-active: var(--color-copper-600);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+ * LIGHT THEME
+ * ═══════════════════════════════════════════════════════════════════════════════ */
+[data-theme="light"] {
+  /* Surfaces */
+  --surface-ground: var(--color-cream-100);
+  --surface-base: var(--color-cream-50);
+  --surface-raised: white;
+  --surface-overlay: var(--color-cream-100);
+
+  /* Text */
+  --text-primary: var(--color-forest-900);
+  --text-secondary: var(--color-cream-600);
+  --text-muted: var(--color-cream-400);
+  --text-accent: var(--color-copper-600);
+
+  /* Borders */
+  --border-default: var(--color-cream-300);
+  --border-muted: var(--color-cream-200);
+  --border-accent: var(--color-copper-400);
+
+  /* Interactive */
+  --interactive-default: var(--color-copper-500);
+  --interactive-hover: var(--color-copper-600);
+  --interactive-active: var(--color-copper-700);
+}
